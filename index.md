@@ -4,12 +4,12 @@ title: Ganime Gödeoğlu
 
 # Hi, I'm Ganime Gödeoğlu 👋
 
-Computer Engineering student at **Bahçeşehir University**.
+Artificial Intelligence Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/ganimegodeoglu) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/ganimegodeoglu)
 
 ---
 
@@ -24,10 +24,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/ganimegodeoglu/ganimegodeoglu.github.io/tree/main/labs/lab05-linked-list) |
 | 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/ganimegodeoglu/ganimegodeoglu.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
 | 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/ganimegodeoglu/ganimegodeoglu.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | - |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/ganimegodeoglu/ganimegodeoglu.github.io/tree/main/labs/lab09-sorting) |
-
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
 
 ---
 
@@ -51,5 +48,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
-My favorite lab was Lab 6 where we built an array-based linked list and practiced recursion. Managing array indexes instead of pointers was the hardest part but it taught me how linked lists and dynamic memory work behind the scenes.
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+My favorite lab was Lab 6, where we built an array-based linked list and practiced recursion. Managing array indexes instead of pointers was the hardest part, but it taught me how linked lists and dynamic memory work behind the scenes.
