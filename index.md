@@ -51,5 +51,5 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
-
+My favorite lab was Lab 6 where we built an array-based linked list and practiced recursion. Managing array indexes instead of pointers was the hardest part but it taught me how linked lists and dynamic memory work behind the scenes.
 *Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
